@@ -1,0 +1,10 @@
+{
+  "name": "bun-google-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run scripts/serve.ts",
+    "start": "bun run scripts/serve.ts",
+    "check": "bun run scripts/smoke.ts"
+  }
+}

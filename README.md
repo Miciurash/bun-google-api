@@ -30,3 +30,24 @@ If you use TypeScript, you can install [`@types/gapi`](https://www.npmjs.com/pac
 ## Links
 
 - [Discussions](https://github.com/google/google-api-javascript-client/issues)
+
+## Bun Development
+
+You can use [Bun](https://bun.sh/) to run a local static server for this repository:
+
+```bash
+bun run dev
+```
+
+By default, the server listens on `http://localhost:3000` and serves files from the repository root.
+You can override the port with `PORT`, for example:
+
+```bash
+PORT=8080 bun run dev
+```
+
+To run a smoke check for the Bun server:
+
+```bash
+bun run check
+```
